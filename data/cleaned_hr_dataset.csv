@@ -1,0 +1,501 @@
+Employee_ID,Name,Age,Gender,Department,Job_Role,Salary,Joining_Date,Experience,Performance_Rating,Attendance,Education,Employment_Status
+EMP0001,Employee_1,28.0,Male,Operations,Executive,50098.0,2021-03-24,2.0,5.0,65.0,PhD,Active
+EMP0002,Employee_2,26.0,Male,HR,Manager,84237.0,2018-09-07,14.3,5.0,86.0,Master's,Resigned
+EMP0003,Employee_3,38.0,Male,Marketing,Manager,109506.0,2024-06-09,3.1,3.0,66.0,Bachelor's,Resigned
+EMP0004,Employee_4,43.0,Female,HR,Specialist,52671.0,2018-12-15,10.7,4.0,65.0,Diploma,On Leave
+EMP0005,Employee_5,44.0,Other,Marketing,Manager,110349.0,2019-01-22,4.6,3.0,65.0,Master's,Active
+EMP0006,Employee_6,38.0,Female,Sales,Executive,39319.0,2023-06-07,13.4,1.0,98.0,Master's,On Leave
+EMP0007,Employee_7,36.0,Male,Operations,Developer,67735.0,2022-11-23,11.1,3.0,63.0,Master's,Active
+EMP0008,Employee_8,46.0,Female,Finance,Analyst,45653.0,2023-04-21,10.0,4.0,69.0,Diploma,Active
+EMP0009,Employee_9,56.0,Other,IT,Executive,115912.0,2024-10-13,7.2,2.0,92.0,PhD,Active
+EMP0010,Employee_10,28.0,Male,HR,Manager,107192.0,2024-10-03,7.7,5.0,89.0,Diploma,On Leave
+EMP0011,Employee_11,28.0,Other,IT,Specialist,116419.0,2022-11-11,2.2,4.0,70.0,PhD,Active
+EMP0012,Employee_12,37.0,Other,IT,Manager,84542.0,2019-11-10,16.8,5.0,98.0,Master's,Active
+EMP0013,Employee_13,31.0,Other,IT,Specialist,18074.0,2023-08-01,2.2,3.0,79.0,Master's,Active
+EMP0014,Employee_14,57.0,Male,IT,Analyst,113932.0,2025-02-25,10.7,2.0,68.0,PhD,On Leave
+EMP0015,Employee_15,37.0,Other,IT,Specialist,73461.0,2021-09-25,14.6,2.0,79.0,PhD,On Leave
+EMP0016,Employee_16,44.0,Female,IT,Specialist,77177.0,2019-04-08,1.3,1.0,97.0,Master's,On Leave
+EMP0017,Employee_17,21.0,Male,IT,Analyst,48007.0,2019-01-28,6.6,5.0,75.0,Diploma,On Leave
+EMP0018,Employee_18,34.0,Other,Sales,Manager,112811.0,2025-04-26,9.5,4.0,72.0,Bachelor's,Active
+EMP0019,Employee_19,48.0,Female,Operations,Developer,71883.0,2025-12-02,13.5,1.0,63.0,PhD,On Leave
+EMP0020,Employee_20,27.0,Male,Finance,Manager,42931.0,2026-08-05,8.4,3.0,89.0,Master's,Active
+EMP0021,Employee_21,56.0,Male,HR,Analyst,103477.0,2026-01-03,18.5,2.0,70.0,PhD,Resigned
+EMP0022,Employee_22,34.0,Female,HR,Analyst,39579.0,2024-01-13,5.3,4.0,78.0,PhD,On Leave
+EMP0023,Employee_23,56.0,Other,HR,Developer,38289.0,2021-05-07,19.4,5.0,94.0,Bachelor's,On Leave
+EMP0024,Employee_24,24.0,Male,HR,Specialist,80493.0,2026-09-06,1.1,5.0,65.0,Master's,Active
+EMP0025,Employee_25,25.0,Other,HR,Manager,70923.0,2019-10-08,11.6,1.0,99.0,Bachelor's,Resigned
+EMP0026,Employee_26,58.0,Other,HR,Specialist,59467.0,2022-04-22,14.3,2.0,76.0,PhD,Active
+EMP0027,Employee_27,40.0,Female,Operations,Executive,116548.0,2019-01-15,12.4,5.0,66.0,Bachelor's,On Leave
+EMP0028,Employee_28,53.0,Female,Unknown,Manager,63745.0,2019-04-12,5.7,4.0,94.0,Diploma,On Leave
+EMP0029,Employee_29,54.0,Male,Operations,Specialist,57240.0,2019-03-09,2.3,1.0,95.0,Master's,Resigned
+EMP0030,Employee_30,59.0,Male,Finance,Executive,44685.0,2022-09-16,5.0,1.0,65.0,PhD,Resigned
+EMP0031,Employee_31,42.0,Female,HR,Manager,101507.0,2022-03-24,8.8,4.0,95.0,Bachelor's,Active
+EMP0032,Employee_32,30.0,Other,HR,Analyst,71963.0,2026-03-14,2.5,3.0,83.0,Bachelor's,Resigned
+EMP0033,Employee_33,36.0,Other,IT,Analyst,64357.0,2026-07-20,15.0,2.0,80.0,Master's,Resigned
+EMP0034,Employee_34,32.0,Other,HR,Executive,71964.0,2021-05-06,15.7,1.0,84.0,Bachelor's,Resigned
+EMP0035,Employee_35,33.0,Female,IT,Executive,58001.0,2021-04-01,13.2,4.0,81.0,Diploma,Active
+EMP0036,Employee_36,43.0,Other,Finance,Specialist,70386.0,2026-06-01,2.3,3.0,71.0,Diploma,Active
+EMP0037,Employee_37,59.0,Female,HR,Executive,113491.0,2023-07-20,19.7,1.0,84.0,Master's,Resigned
+EMP0038,Employee_38,48.0,Male,HR,Specialist,88575.0,2021-06-14,1.4,3.0,99.0,Diploma,On Leave
+EMP0039,Employee_39,40.0,Other,HR,Executive,105410.0,2024-06-13,13.9,5.0,68.0,Master's,Resigned
+EMP0040,Employee_40,45.0,Other,Operations,Manager,98676.0,2022-07-18,16.7,3.0,78.0,Master's,Resigned
+EMP0041,Employee_41,59.0,Other,Marketing,Executive,78946.0,2025-08-22,4.3,4.0,70.0,Bachelor's,Resigned
+EMP0042,Employee_42,60.0,Female,Marketing,Analyst,116453.0,2021-11-10,4.5,2.0,69.0,Bachelor's,Active
+EMP0043,Employee_43,51.0,Other,IT,Analyst,77692.0,2024-11-19,3.9,3.0,91.0,PhD,Active
+EMP0044,Employee_44,21.0,Male,IT,Developer,46683.0,2020-12-17,9.3,5.0,75.0,Bachelor's,Resigned
+EMP0045,Employee_45,50.0,Other,IT,Specialist,91259.0,2023-08-20,16.3,5.0,87.0,PhD,Active
+EMP0046,Employee_46,51.0,Female,Operations,Executive,116536.0,2021-11-09,15.3,5.0,91.0,Master's,Resigned
+EMP0047,Employee_47,25.0,Other,Sales,Executive,48735.0,2022-06-11,17.9,1.0,68.0,Master's,Active
+EMP0048,Employee_48,30.0,Other,Sales,Manager,26418.0,2024-07-11,10.9,4.0,63.0,Master's,Resigned
+EMP0049,Employee_49,58.0,Other,Sales,Analyst,118348.0,2024-08-01,18.9,3.0,84.0,PhD,On Leave
+EMP0050,Employee_50,55.0,Other,Operations,Manager,81993.0,2021-05-14,9.7,4.0,81.0,PhD,On Leave
+EMP0051,Employee_51,50.0,Male,IT,Specialist,88008.0,2018-07-19,11.3,1.0,65.0,PhD,Active
+EMP0052,Employee_52,32.0,Male,Sales,Executive,67689.0,2023-04-15,6.5,4.0,77.0,PhD,Resigned
+EMP0053,Employee_53,51.0,Male,HR,Specialist,24826.0,2023-04-21,1.4,1.0,61.0,Master's,Active
+EMP0054,Employee_54,60.0,Male,HR,Manager,34544.0,2025-11-04,11.3,2.0,89.0,Diploma,Resigned
+EMP0055,Employee_55,59.0,Other,IT,Analyst,119946.0,2020-05-04,11.6,3.0,96.0,PhD,Resigned
+EMP0056,Employee_56,33.0,Male,Operations,Specialist,108520.0,2021-02-23,15.4,5.0,67.0,Bachelor's,Resigned
+EMP0057,Employee_57,48.0,Other,Marketing,Executive,27038.0,2026-11-11,0.3,4.0,91.0,Bachelor's,Resigned
+EMP0058,Employee_58,50.0,Other,Finance,Manager,75080.0,2020-12-17,19.3,3.0,99.0,PhD,Resigned
+EMP0059,Employee_59,58.0,Female,Sales,Executive,50177.0,2019-05-15,4.9,4.0,96.0,PhD,Resigned
+EMP0060,Employee_60,52.0,Female,HR,Manager,81904.0,2021-06-26,5.2,3.0,98.0,Diploma,On Leave
+EMP0061,Employee_61,54.0,Male,HR,Analyst,49635.0,2024-08-18,15.2,4.0,91.0,PhD,Active
+EMP0062,Employee_62,39.0,Male,HR,Developer,108673.0,2021-05-22,11.6,4.0,95.0,Diploma,Resigned
+EMP0063,Employee_63,56.0,Female,Operations,Executive,110124.0,2025-05-10,5.0,1.0,72.0,Diploma,Active
+EMP0064,Employee_64,55.0,Other,Operations,Manager,43105.0,2021-12-16,5.5,5.0,93.0,Diploma,Active
+EMP0065,Employee_65,39.0,Male,IT,Executive,41519.0,2022-01-23,10.7,3.0,62.0,Bachelor's,On Leave
+EMP0066,Employee_66,29.0,Other,Finance,Developer,31446.0,2018-10-10,9.4,4.0,81.0,Master's,Active
+EMP0067,Employee_67,51.0,Male,Finance,Analyst,71963.0,2025-02-19,12.6,1.0,69.0,Master's,On Leave
+EMP0068,Employee_68,26.0,Male,Finance,Analyst,91147.0,2024-10-20,15.8,2.0,93.0,PhD,Resigned
+EMP0069,Employee_69,42.0,Other,Sales,Developer,58026.0,2018-10-24,2.0,2.0,100.0,Master's,Resigned
+EMP0070,Employee_70,26.0,Male,Operations,Manager,40782.0,2026-02-06,0.1,4.0,98.0,PhD,Resigned
+EMP0071,Employee_71,35.0,Female,HR,Executive,110141.0,2025-02-22,4.7,3.0,100.0,Master's,Resigned
+EMP0072,Employee_72,55.0,Male,HR,Manager,52816.0,2020-02-02,3.3,3.0,98.0,Diploma,Resigned
+EMP0073,Employee_73,50.0,Other,HR,Executive,109715.0,2024-05-17,10.8,4.0,65.0,Bachelor's,Resigned
+EMP0074,Employee_74,42.0,Other,Operations,Executive,21390.0,2019-04-22,16.7,5.0,97.0,Bachelor's,On Leave
+EMP0075,Employee_75,57.0,Male,Finance,Manager,79669.0,2026-11-15,18.3,2.0,97.0,PhD,On Leave
+EMP0076,Employee_76,26.0,Female,Sales,Executive,71523.0,2023-06-22,2.1,2.0,81.0,PhD,On Leave
+EMP0077,Employee_77,39.0,Other,Sales,Developer,117680.0,2026-01-15,1.8,3.0,80.0,Bachelor's,Resigned
+EMP0078,Employee_78,21.0,Other,Marketing,Specialist,78552.0,2024-01-07,10.4,5.0,91.0,PhD,Active
+EMP0079,Employee_79,38.0,Other,IT,Manager,55752.0,2025-12-16,2.4,5.0,75.0,Master's,Resigned
+EMP0080,Employee_80,21.0,Other,Marketing,Developer,30217.0,2021-02-15,18.9,2.0,91.0,Diploma,On Leave
+EMP0081,Employee_81,38.0,Female,Operations,Developer,79894.0,2021-08-18,2.9,2.0,98.0,Master's,Active
+EMP0082,Employee_82,47.0,Female,Finance,Specialist,53018.0,2018-05-24,6.0,5.0,97.0,PhD,Active
+EMP0083,Employee_83,55.0,Female,Sales,Executive,61573.0,2026-09-13,9.1,3.0,72.0,Master's,On Leave
+EMP0084,Employee_84,35.0,Female,Sales,Analyst,59704.0,2025-12-26,7.6,2.0,91.0,Bachelor's,Active
+EMP0085,Employee_85,58.0,Female,Marketing,Analyst,75711.0,2019-09-15,0.3,2.0,86.0,Master's,Active
+EMP0086,Employee_86,37.0,Female,Sales,Specialist,108794.0,2024-11-03,17.0,5.0,84.0,Diploma,On Leave
+EMP0087,Employee_87,52.0,Other,Operations,Analyst,98931.0,2019-04-21,13.7,3.0,74.0,Bachelor's,Resigned
+EMP0088,Employee_88,27.0,Female,HR,Manager,108964.0,2022-01-02,6.5,1.0,78.0,Diploma,Resigned
+EMP0089,Employee_89,30.0,Male,Sales,Specialist,72008.0,2020-03-06,1.6,4.0,99.0,Master's,Resigned
+EMP0090,Employee_90,30.0,Male,Marketing,Developer,101611.0,2022-08-09,13.3,4.0,78.0,Master's,Active
+EMP0091,Employee_91,43.0,Other,Sales,Executive,101746.0,2024-12-09,9.1,3.0,72.0,PhD,Resigned
+EMP0092,Employee_92,36.0,Female,HR,Specialist,65049.0,2022-12-10,0.4,4.0,77.0,Bachelor's,On Leave
+EMP0093,Employee_93,24.0,Other,Operations,Developer,55512.0,2021-10-26,7.0,2.0,99.0,Diploma,On Leave
+EMP0094,Employee_94,29.0,Other,Operations,Analyst,100242.0,2018-05-26,8.8,5.0,83.0,Master's,Active
+EMP0095,Employee_95,41.0,Other,Finance,Developer,41021.0,2021-03-26,10.8,3.0,93.0,Diploma,Active
+EMP0096,Employee_96,51.0,Female,Finance,Executive,33095.0,2025-02-05,15.1,2.0,85.0,Diploma,Active
+EMP0097,Employee_97,21.0,Female,Sales,Specialist,34199.0,2025-06-22,15.0,3.0,97.0,PhD,On Leave
+EMP0098,Employee_98,27.0,Other,Finance,Manager,79797.0,2018-10-18,6.6,5.0,74.0,Bachelor's,On Leave
+EMP0099,Employee_99,40.0,Other,Sales,Developer,33292.0,2020-01-02,6.1,4.0,67.0,Bachelor's,Active
+EMP0100,Employee_100,29.0,Female,Marketing,Developer,66629.0,2026-07-19,14.8,2.0,86.0,Bachelor's,Resigned
+EMP0101,Employee_101,47.0,Female,Marketing,Analyst,108476.0,2023-04-15,8.9,2.0,83.0,Bachelor's,On Leave
+EMP0102,Employee_102,55.0,Other,Finance,Executive,25936.0,2024-05-07,19.4,4.0,65.0,Master's,On Leave
+EMP0103,Employee_103,59.0,Male,Operations,Analyst,61713.0,2021-03-26,11.3,1.0,95.0,Master's,On Leave
+EMP0104,Employee_104,35.0,Female,IT,Manager,96116.0,2018-05-28,19.7,2.0,94.0,Diploma,Active
+EMP0105,Employee_105,42.0,Male,HR,Analyst,64955.0,2021-10-11,0.3,3.0,63.0,Master's,On Leave
+EMP0106,Employee_106,54.0,Male,Sales,Analyst,80422.0,2025-06-17,11.9,4.0,92.0,Master's,On Leave
+EMP0107,Employee_107,54.0,Female,HR,Developer,102323.0,2018-01-16,16.9,4.0,66.0,PhD,On Leave
+EMP0108,Employee_108,25.0,Male,Sales,Executive,97730.0,2020-02-05,5.5,5.0,95.0,Diploma,Resigned
+EMP0109,Employee_109,54.0,Female,Marketing,Developer,84263.0,2024-02-26,14.0,5.0,73.0,PhD,Resigned
+EMP0110,Employee_110,47.0,Female,IT,Developer,70262.0,2024-12-04,6.3,3.0,76.0,Diploma,Active
+EMP0111,Employee_111,51.0,Male,Operations,Analyst,29188.0,2019-07-04,14.9,3.0,68.0,Bachelor's,On Leave
+EMP0112,Employee_112,56.0,Female,Marketing,Analyst,71845.0,2023-11-25,8.5,1.0,78.0,Diploma,Resigned
+EMP0113,Employee_113,57.0,Other,HR,Manager,38280.0,2025-04-28,2.2,5.0,83.0,Bachelor's,Resigned
+EMP0114,Employee_114,35.0,Female,Marketing,Specialist,118588.0,2026-01-20,18.6,3.0,61.0,Master's,Resigned
+EMP0115,Employee_115,40.0,Female,Operations,Executive,18800.0,2020-03-19,13.1,1.0,69.0,Bachelor's,Active
+EMP0116,Employee_116,54.0,Male,Unknown,Developer,73028.0,2025-06-06,7.4,3.0,96.0,Bachelor's,Active
+EMP0117,Employee_117,31.0,Other,IT,Analyst,106338.0,2019-05-15,13.2,4.0,98.0,PhD,Resigned
+EMP0118,Employee_118,34.0,Other,Finance,Analyst,63242.0,2024-02-10,13.6,5.0,91.0,Diploma,Active
+EMP0119,Employee_119,46.0,Other,IT,Analyst,19007.0,2021-05-07,15.3,3.0,78.0,Diploma,Active
+EMP0120,Employee_120,52.0,Other,HR,Developer,41028.0,2020-07-18,14.1,5.0,95.0,Diploma,Active
+EMP0121,Employee_121,23.0,Female,Sales,Analyst,78260.0,2019-06-19,8.6,4.0,100.0,PhD,Resigned
+EMP0122,Employee_122,46.0,Male,HR,Executive,40527.0,2025-12-12,1.8,1.0,75.0,PhD,On Leave
+EMP0123,Employee_123,54.0,Male,Sales,Developer,58668.0,2023-04-11,15.6,1.0,92.0,Bachelor's,On Leave
+EMP0124,Employee_124,33.0,Female,Marketing,Executive,71963.0,2020-04-04,2.9,2.0,71.0,Master's,On Leave
+EMP0125,Employee_125,42.0,Other,HR,Developer,78811.0,2025-11-19,12.9,5.0,80.0,Diploma,Active
+EMP0126,Employee_126,25.0,Female,Sales,Developer,100756.0,2022-05-19,1.1,5.0,64.0,Diploma,Resigned
+EMP0127,Employee_127,23.0,Male,Sales,Executive,55627.0,2019-11-28,19.5,1.0,99.0,PhD,Resigned
+EMP0128,Employee_128,56.0,Other,Marketing,Analyst,76947.0,2021-06-20,9.5,2.0,63.0,PhD,Active
+EMP0129,Employee_129,26.0,Other,Finance,Manager,23130.0,2021-12-15,19.8,5.0,93.0,Master's,Resigned
+EMP0130,Employee_130,39.0,Female,Finance,Developer,119510.0,2023-11-20,1.0,3.0,64.0,Diploma,Active
+EMP0131,Employee_131,45.0,Female,Marketing,Executive,112861.0,2020-06-03,11.7,2.0,82.0,Diploma,On Leave
+EMP0132,Employee_132,46.0,Male,Operations,Specialist,110908.0,2019-05-18,7.5,3.0,68.0,Bachelor's,On Leave
+EMP0133,Employee_133,48.0,Other,Operations,Executive,20389.0,2023-05-06,19.0,3.0,91.0,Master's,Active
+EMP0134,Employee_134,30.0,Male,IT,Executive,31256.0,2026-09-27,14.8,5.0,62.0,Diploma,On Leave
+EMP0135,Employee_135,59.0,Female,IT,Manager,39266.0,2020-12-25,12.5,2.0,88.0,Bachelor's,Resigned
+EMP0136,Employee_136,36.0,Female,Finance,Specialist,55346.0,2025-04-18,4.8,4.0,72.0,Diploma,On Leave
+EMP0137,Employee_137,49.0,Female,Marketing,Executive,119990.0,2024-09-17,8.4,2.0,72.0,Master's,Resigned
+EMP0138,Employee_138,51.0,Female,HR,Specialist,31446.0,2026-02-10,1.7,2.0,77.0,PhD,On Leave
+EMP0139,Employee_139,48.0,Male,IT,Manager,77130.0,2023-01-14,1.1,5.0,83.0,Master's,Resigned
+EMP0140,Employee_140,44.0,Male,HR,Analyst,59770.0,2019-12-21,6.7,2.0,68.0,Bachelor's,Resigned
+EMP0141,Employee_141,29.0,Other,Sales,Developer,76799.0,2018-02-01,5.1,2.0,95.0,PhD,Active
+EMP0142,Employee_142,36.0,Female,Finance,Analyst,24258.0,2021-07-21,15.9,4.0,64.0,Bachelor's,Resigned
+EMP0143,Employee_143,55.0,Male,Marketing,Specialist,93372.0,2021-12-05,5.8,1.0,99.0,Diploma,Active
+EMP0144,Employee_144,47.0,Male,Marketing,Analyst,86614.0,2023-02-17,10.9,5.0,95.0,Bachelor's,Resigned
+EMP0145,Employee_145,23.0,Other,Sales,Developer,66929.0,2022-12-01,7.1,1.0,82.0,Master's,On Leave
+EMP0146,Employee_146,27.0,Other,Operations,Executive,35486.0,2018-06-18,6.8,2.0,89.0,PhD,On Leave
+EMP0147,Employee_147,29.0,Male,IT,Developer,22847.0,2022-04-02,15.8,1.0,80.0,Diploma,On Leave
+EMP0148,Employee_148,55.0,Female,Sales,Executive,22799.0,2021-05-12,17.2,1.0,81.0,Diploma,Active
+EMP0149,Employee_149,48.0,Female,Finance,Developer,68678.0,2023-03-16,13.8,3.0,93.0,Diploma,Active
+EMP0150,Employee_150,48.0,Male,Operations,Developer,96964.0,2020-09-10,6.4,1.0,80.0,Diploma,Resigned
+EMP0151,Employee_151,59.0,Other,Sales,Developer,39842.0,2025-06-15,0.8,3.0,99.0,PhD,Resigned
+EMP0152,Employee_152,24.0,Male,Operations,Developer,65619.0,2026-12-22,3.2,1.0,69.0,PhD,Active
+EMP0153,Employee_153,25.0,Male,IT,Executive,65467.0,2024-10-02,12.1,4.0,83.0,Diploma,Resigned
+EMP0154,Employee_154,57.0,Male,HR,Specialist,66096.0,2024-06-21,5.6,1.0,61.0,Master's,Resigned
+EMP0155,Employee_155,45.0,Other,Marketing,Analyst,52311.0,2022-12-15,4.3,5.0,78.0,PhD,Active
+EMP0156,Employee_156,42.0,Male,HR,Developer,40630.0,2025-02-26,13.6,3.0,82.0,Bachelor's,On Leave
+EMP0157,Employee_157,39.0,Female,Marketing,Manager,111298.0,2020-06-17,4.5,2.0,68.0,Master's,Resigned
+EMP0158,Employee_158,44.0,Other,HR,Specialist,66353.0,2025-09-05,12.2,1.0,64.0,Diploma,Resigned
+EMP0159,Employee_159,51.0,Other,Operations,Developer,118815.0,2024-10-03,2.5,3.0,64.0,PhD,Resigned
+EMP0160,Employee_160,54.0,Female,Operations,Manager,90260.0,2020-03-14,10.1,1.0,67.0,Master's,Resigned
+EMP0161,Employee_161,31.0,Female,IT,Manager,63353.0,2026-05-28,1.6,2.0,100.0,Diploma,Active
+EMP0162,Employee_162,40.0,Other,Operations,Specialist,30245.0,2026-11-06,11.8,5.0,69.0,Master's,On Leave
+EMP0163,Employee_163,59.0,Female,Marketing,Specialist,23399.0,2018-02-02,19.0,5.0,76.0,Master's,On Leave
+EMP0164,Employee_164,60.0,Other,Sales,Analyst,83278.0,2026-05-21,19.1,4.0,75.0,PhD,Resigned
+EMP0165,Employee_165,25.0,Other,Sales,Analyst,38719.0,2025-07-16,9.3,3.0,98.0,Master's,Resigned
+EMP0166,Employee_166,41.0,Other,Operations,Executive,70260.0,2020-06-17,11.2,3.0,75.0,PhD,Active
+EMP0167,Employee_167,49.0,Male,Finance,Manager,30689.0,2018-05-13,17.3,4.0,75.0,Master's,Resigned
+EMP0168,Employee_168,41.0,Male,Marketing,Manager,83308.0,2026-08-16,17.6,4.0,61.0,Bachelor's,Resigned
+EMP0169,Employee_169,50.0,Male,Marketing,Manager,94460.0,2023-01-02,5.6,5.0,90.0,Diploma,On Leave
+EMP0170,Employee_170,27.0,Female,HR,Manager,52664.0,2023-07-12,0.9,1.0,96.0,Master's,Resigned
+EMP0171,Employee_171,39.0,Male,Marketing,Developer,84093.0,2025-09-09,16.5,5.0,99.0,Bachelor's,Active
+EMP0172,Employee_172,46.0,Female,HR,Executive,91116.0,2023-03-07,12.0,4.0,92.0,Bachelor's,Active
+EMP0173,Employee_173,29.0,Other,HR,Executive,80094.0,2026-08-05,12.1,5.0,68.0,Diploma,On Leave
+EMP0174,Employee_174,31.0,Female,Finance,Specialist,114904.0,2022-10-11,10.1,5.0,94.0,PhD,On Leave
+EMP0175,Employee_175,40.0,Female,Marketing,Analyst,66281.0,2023-11-04,19.6,5.0,79.0,Bachelor's,On Leave
+EMP0176,Employee_176,37.0,Other,Sales,Specialist,93711.0,2021-12-02,11.7,2.0,93.0,PhD,Active
+EMP0177,Employee_177,36.0,Male,Operations,Specialist,109818.0,2019-04-01,8.8,4.0,69.0,PhD,On Leave
+EMP0178,Employee_178,47.0,Other,IT,Specialist,79814.0,2018-12-05,10.4,5.0,80.0,PhD,On Leave
+EMP0179,Employee_179,41.0,Male,Sales,Developer,87878.0,2023-09-12,13.5,3.0,99.0,PhD,Active
+EMP0180,Employee_180,38.0,Other,IT,Executive,47473.0,2022-05-23,4.1,4.0,80.0,PhD,Resigned
+EMP0181,Employee_181,38.0,Female,Marketing,Analyst,93166.0,2026-07-13,16.4,2.0,78.0,Bachelor's,Resigned
+EMP0182,Employee_182,26.0,Female,Operations,Developer,103979.0,2022-12-16,4.3,3.0,77.0,Diploma,Active
+EMP0183,Employee_183,60.0,Other,HR,Specialist,49363.0,2021-01-22,18.1,2.0,100.0,Master's,Active
+EMP0184,Employee_184,47.0,Female,HR,Developer,31178.0,2020-01-18,19.6,2.0,86.0,PhD,Resigned
+EMP0185,Employee_185,33.0,Female,Operations,Executive,55409.0,2018-02-21,11.5,5.0,62.0,Master's,Resigned
+EMP0186,Employee_186,23.0,Female,IT,Developer,42420.0,2022-01-01,6.0,5.0,66.0,Diploma,Resigned
+EMP0187,Employee_187,55.0,Other,Sales,Developer,35589.0,2026-08-09,3.9,1.0,81.0,Master's,On Leave
+EMP0188,Employee_188,37.0,Other,Sales,Manager,19846.0,2023-05-19,13.5,2.0,71.0,PhD,Resigned
+EMP0189,Employee_189,41.0,Male,Marketing,Developer,105720.0,2019-03-05,9.5,2.0,60.0,Diploma,Resigned
+EMP0190,Employee_190,49.0,Female,IT,Executive,57576.0,2018-05-21,7.2,2.0,63.0,Bachelor's,Resigned
+EMP0191,Employee_191,31.0,Female,Finance,Specialist,110216.0,2022-12-04,12.8,3.0,83.0,Master's,Active
+EMP0192,Employee_192,51.0,Male,IT,Developer,116007.0,2023-07-23,11.0,4.0,94.0,Master's,Active
+EMP0193,Employee_193,59.0,Male,Operations,Specialist,76556.0,2026-12-12,1.6,5.0,67.0,Bachelor's,On Leave
+EMP0194,Employee_194,33.0,Other,Marketing,Specialist,37641.0,2020-06-28,10.4,1.0,73.0,PhD,Active
+EMP0195,Employee_195,49.0,Male,Marketing,Developer,71963.0,2026-07-15,11.3,5.0,89.0,Diploma,On Leave
+EMP0196,Employee_196,46.0,Female,HR,Analyst,115754.0,2021-10-03,0.9,3.0,64.0,Bachelor's,Active
+EMP0197,Employee_197,23.0,Female,Sales,Developer,41590.0,2020-11-24,12.9,4.0,83.0,PhD,Resigned
+EMP0198,Employee_198,45.0,Male,Sales,Specialist,35431.0,2023-02-06,19.9,4.0,93.0,Master's,On Leave
+EMP0199,Employee_199,21.0,Male,IT,Executive,78686.0,2026-07-18,7.6,2.0,75.0,PhD,Resigned
+EMP0200,Employee_200,38.0,Male,IT,Analyst,22222.0,2024-10-25,18.7,1.0,75.0,Master's,Active
+EMP0201,Employee_201,59.0,Male,HR,Developer,96352.0,2018-04-24,0.9,4.0,74.0,Master's,Active
+EMP0202,Employee_202,53.0,Female,IT,Manager,113881.0,2023-10-20,15.5,3.0,75.0,Diploma,Active
+EMP0203,Employee_203,54.0,Male,Operations,Developer,57387.0,2022-01-18,19.0,2.0,100.0,PhD,On Leave
+EMP0204,Employee_204,24.0,Female,Sales,Developer,86742.0,2023-12-14,8.2,3.0,84.0,Master's,On Leave
+EMP0205,Employee_205,36.0,Male,Sales,Executive,110743.0,2020-08-02,11.2,4.0,95.0,Master's,Resigned
+EMP0206,Employee_206,37.0,Male,IT,Executive,102765.0,2019-08-28,7.4,5.0,72.0,Bachelor's,Resigned
+EMP0207,Employee_207,59.0,Other,Sales,Analyst,27539.0,2021-10-24,13.4,2.0,90.0,Master's,Resigned
+EMP0208,Employee_208,21.0,Male,Finance,Manager,115186.0,2019-12-25,9.6,2.0,98.0,Master's,Resigned
+EMP0209,Employee_209,56.0,Female,IT,Executive,67894.0,2025-09-21,7.2,3.0,83.0,PhD,Resigned
+EMP0210,Employee_210,51.0,Female,HR,Manager,66589.0,2023-07-02,11.3,2.0,69.0,Bachelor's,Resigned
+EMP0211,Employee_211,58.0,Other,Marketing,Developer,56691.0,2020-04-11,4.6,5.0,75.0,PhD,On Leave
+EMP0212,Employee_212,42.0,Female,Operations,Developer,112838.0,2025-08-06,14.7,3.0,70.0,Master's,On Leave
+EMP0213,Employee_213,52.0,Male,Marketing,Specialist,102123.0,2018-09-02,16.8,3.0,63.0,Bachelor's,Resigned
+EMP0214,Employee_214,35.0,Male,IT,Manager,19198.0,2021-09-15,7.5,5.0,100.0,PhD,On Leave
+EMP0215,Employee_215,22.0,Male,Sales,Specialist,90305.0,2024-01-01,10.6,3.0,94.0,Diploma,Active
+EMP0216,Employee_216,48.0,Male,Marketing,Analyst,30624.0,2026-03-08,3.8,5.0,76.0,Diploma,Resigned
+EMP0217,Employee_217,26.0,Female,Sales,Developer,78161.0,2021-12-08,6.0,1.0,62.0,Bachelor's,Resigned
+EMP0218,Employee_218,45.0,Other,Sales,Developer,25355.0,2018-12-06,1.7,4.0,81.0,Bachelor's,On Leave
+EMP0219,Employee_219,35.0,Male,HR,Specialist,80324.0,2022-01-03,13.7,3.0,94.0,Bachelor's,Active
+EMP0220,Employee_220,22.0,Male,Finance,Specialist,36899.0,2024-02-10,3.2,2.0,96.0,PhD,On Leave
+EMP0221,Employee_221,42.0,Female,Marketing,Manager,108349.0,2019-09-24,19.5,1.0,66.0,PhD,Active
+EMP0222,Employee_222,42.0,Other,HR,Specialist,96067.0,2024-06-01,12.7,4.0,91.0,Master's,Resigned
+EMP0223,Employee_223,45.0,Female,Marketing,Manager,107088.0,2024-02-25,12.4,2.0,64.0,Bachelor's,Resigned
+EMP0224,Employee_224,45.0,Other,IT,Manager,114948.0,2024-06-12,2.1,1.0,79.0,PhD,Resigned
+EMP0225,Employee_225,27.0,Male,Finance,Analyst,42561.0,2024-08-18,11.1,4.0,66.0,Bachelor's,Active
+EMP0226,Employee_226,56.0,Male,Finance,Specialist,96386.0,2023-07-01,5.8,4.0,65.0,Master's,On Leave
+EMP0227,Employee_227,31.0,Other,Marketing,Developer,40216.0,2020-05-10,5.4,2.0,64.0,Master's,Resigned
+EMP0228,Employee_228,47.0,Female,Finance,Developer,28082.0,2023-05-08,14.4,4.0,98.0,Master's,Resigned
+EMP0229,Employee_229,29.0,Female,HR,Analyst,69864.0,2023-10-13,16.1,3.0,88.0,Diploma,Resigned
+EMP0230,Employee_230,59.0,Male,Operations,Executive,60030.0,2021-08-11,3.6,4.0,80.0,Diploma,On Leave
+EMP0231,Employee_231,52.0,Other,Operations,Manager,60714.0,2024-05-27,15.7,3.0,67.0,Master's,On Leave
+EMP0232,Employee_232,32.0,Other,Marketing,Specialist,21527.0,2025-12-07,8.8,3.0,64.0,PhD,On Leave
+EMP0233,Employee_233,29.0,Other,Sales,Executive,49722.0,2022-11-05,14.3,4.0,64.0,PhD,On Leave
+EMP0234,Employee_234,58.0,Female,Sales,Specialist,84402.0,2024-09-02,15.8,3.0,94.0,Bachelor's,Active
+EMP0235,Employee_235,43.0,Male,IT,Specialist,23806.0,2024-06-26,8.6,1.0,66.0,Diploma,Active
+EMP0236,Employee_236,54.0,Other,Marketing,Specialist,108133.0,2021-08-12,7.8,5.0,92.0,Master's,Resigned
+EMP0237,Employee_237,51.0,Male,HR,Executive,72522.0,2019-02-27,18.8,2.0,82.0,Diploma,Resigned
+EMP0238,Employee_238,34.0,Other,Sales,Developer,71963.0,2025-02-15,14.4,4.0,80.0,Bachelor's,Resigned
+EMP0239,Employee_239,28.0,Male,HR,Executive,102930.0,2019-11-26,3.3,2.0,93.0,Master's,On Leave
+EMP0240,Employee_240,42.0,Other,IT,Developer,78562.0,2021-07-21,3.7,4.0,85.0,Bachelor's,On Leave
+EMP0241,Employee_241,33.0,Female,Marketing,Specialist,74302.0,2024-01-23,4.3,3.0,64.0,Bachelor's,On Leave
+EMP0242,Employee_242,44.0,Female,IT,Manager,77972.0,2019-05-22,17.3,5.0,100.0,Diploma,On Leave
+EMP0243,Employee_243,60.0,Female,Sales,Specialist,32972.0,2023-06-28,9.2,2.0,79.0,Bachelor's,On Leave
+EMP0244,Employee_244,41.0,Male,IT,Manager,58026.0,2019-03-12,13.9,5.0,84.0,PhD,On Leave
+EMP0245,Employee_245,57.0,Female,IT,Developer,42347.0,2025-11-18,13.9,2.0,95.0,Master's,Resigned
+EMP0246,Employee_246,29.0,Male,Finance,Executive,77113.0,2018-06-01,9.7,2.0,84.0,PhD,Resigned
+EMP0247,Employee_247,52.0,Female,Operations,Developer,82054.0,2020-02-19,0.6,2.0,78.0,Bachelor's,Resigned
+EMP0248,Employee_248,55.0,Female,IT,Manager,77942.0,2025-09-17,2.3,1.0,77.0,Diploma,On Leave
+EMP0249,Employee_249,49.0,Other,HR,Manager,73725.0,2019-12-27,13.1,2.0,79.0,Bachelor's,Resigned
+EMP0250,Employee_250,43.0,Male,Finance,Developer,33386.0,2021-04-26,14.8,3.0,99.0,PhD,Active
+EMP0251,Employee_251,29.0,Male,Marketing,Manager,25780.0,2023-09-09,11.9,2.0,80.0,Diploma,Resigned
+EMP0252,Employee_252,38.0,Other,Marketing,Analyst,35771.0,2024-01-09,17.3,2.0,68.0,Master's,Active
+EMP0253,Employee_253,41.0,Male,Operations,Developer,82154.0,2020-10-21,5.4,4.0,84.0,PhD,Active
+EMP0254,Employee_254,26.0,Female,Operations,Specialist,116278.0,2022-12-12,9.1,4.0,80.0,Bachelor's,On Leave
+EMP0255,Employee_255,50.0,Other,HR,Executive,26300.0,2026-07-07,19.4,2.0,91.0,Diploma,Resigned
+EMP0256,Employee_256,42.0,Other,Finance,Specialist,35117.0,2025-06-22,15.2,1.0,66.0,PhD,Active
+EMP0257,Employee_257,31.0,Female,HR,Developer,18088.0,2024-04-23,18.2,3.0,70.0,Diploma,Active
+EMP0258,Employee_258,44.0,Female,Unknown,Analyst,66738.0,2020-01-13,12.5,2.0,87.0,Bachelor's,On Leave
+EMP0259,Employee_259,21.0,Male,HR,Developer,28215.0,2020-10-08,10.4,4.0,60.0,Bachelor's,On Leave
+EMP0260,Employee_260,28.0,Female,Finance,Manager,80613.0,2019-04-13,1.8,1.0,66.0,Diploma,Resigned
+EMP0261,Employee_261,29.0,Female,Finance,Manager,102092.0,2020-02-17,11.3,5.0,70.0,PhD,Resigned
+EMP0262,Employee_262,34.0,Other,Operations,Manager,71963.0,2025-04-03,17.9,2.0,67.0,PhD,Resigned
+EMP0263,Employee_263,41.0,Male,Sales,Manager,54302.0,2019-04-18,12.0,5.0,78.0,Bachelor's,On Leave
+EMP0264,Employee_264,34.0,Other,Finance,Specialist,84784.0,2021-12-13,5.9,1.0,75.0,PhD,Resigned
+EMP0265,Employee_265,36.0,Female,HR,Specialist,27307.0,2026-01-12,18.7,2.0,84.0,PhD,Resigned
+EMP0266,Employee_266,32.0,Female,Marketing,Analyst,20187.0,2019-01-09,4.3,1.0,85.0,Diploma,On Leave
+EMP0267,Employee_267,53.0,Female,Operations,Developer,109987.0,2024-02-21,10.7,5.0,69.0,Diploma,Active
+EMP0268,Employee_268,26.0,Other,Unknown,Manager,38365.0,2026-06-13,11.7,1.0,79.0,PhD,On Leave
+EMP0269,Employee_269,24.0,Male,IT,Analyst,74948.0,2019-08-20,12.2,3.0,71.0,Bachelor's,Active
+EMP0270,Employee_270,29.0,Other,Operations,Analyst,39473.0,2025-06-17,10.3,3.0,70.0,Diploma,Active
+EMP0271,Employee_271,38.0,Other,Operations,Analyst,119112.0,2018-06-26,8.6,5.0,64.0,Diploma,On Leave
+EMP0272,Employee_272,25.0,Female,Marketing,Developer,84949.0,2023-01-16,17.2,2.0,83.0,Master's,Resigned
+EMP0273,Employee_273,57.0,Other,HR,Analyst,47937.0,2026-01-02,17.2,1.0,75.0,Bachelor's,Resigned
+EMP0274,Employee_274,45.0,Male,Finance,Manager,22635.0,2026-12-24,13.1,2.0,80.0,Master's,Resigned
+EMP0275,Employee_275,41.0,Female,Operations,Analyst,92912.0,2023-02-17,13.5,1.0,71.0,Master's,On Leave
+EMP0276,Employee_276,46.0,Male,HR,Developer,55002.0,2022-06-03,11.1,1.0,83.0,Master's,Resigned
+EMP0277,Employee_277,40.0,Other,Marketing,Specialist,49795.0,2025-06-19,19.4,2.0,94.0,Master's,Active
+EMP0278,Employee_278,47.0,Male,HR,Manager,88981.0,2023-11-27,13.9,1.0,81.0,Bachelor's,On Leave
+EMP0279,Employee_279,40.0,Male,Sales,Manager,87443.0,2021-07-16,19.2,2.0,77.0,Bachelor's,Active
+EMP0280,Employee_280,54.0,Female,IT,Executive,78091.0,2019-10-04,10.1,4.0,64.0,Bachelor's,Resigned
+EMP0281,Employee_281,29.0,Male,Operations,Executive,52208.0,2023-07-23,16.6,3.0,80.0,PhD,Resigned
+EMP0282,Employee_282,25.0,Male,IT,Manager,118944.0,2019-03-04,3.3,4.0,80.0,PhD,Active
+EMP0283,Employee_283,43.0,Male,Marketing,Developer,58410.0,2025-05-28,2.4,2.0,79.0,Bachelor's,Active
+EMP0284,Employee_284,30.0,Male,Finance,Manager,64627.0,2024-09-02,13.5,3.0,71.0,Bachelor's,Resigned
+EMP0285,Employee_285,56.0,Other,Sales,Specialist,50748.0,2019-08-04,16.1,2.0,67.0,Bachelor's,Active
+EMP0286,Employee_286,29.0,Male,IT,Developer,66790.0,2019-10-19,5.2,1.0,61.0,Bachelor's,Active
+EMP0287,Employee_287,49.0,Male,Operations,Analyst,61456.0,2019-01-15,1.0,5.0,87.0,PhD,Resigned
+EMP0288,Employee_288,45.0,Other,HR,Developer,40650.0,2023-04-06,5.5,4.0,69.0,Bachelor's,On Leave
+EMP0289,Employee_289,60.0,Male,Marketing,Executive,83390.0,2024-09-16,1.2,3.0,84.0,Master's,Resigned
+EMP0290,Employee_290,54.0,Male,IT,Specialist,20559.0,2024-12-12,9.6,4.0,82.0,Diploma,Resigned
+EMP0291,Employee_291,32.0,Male,Finance,Executive,96265.0,2021-01-26,15.6,1.0,90.0,Diploma,On Leave
+EMP0292,Employee_292,31.0,Male,IT,Manager,104096.0,2021-05-18,16.3,1.0,74.0,PhD,Resigned
+EMP0293,Employee_293,32.0,Male,IT,Specialist,59681.0,2023-10-01,14.1,3.0,96.0,Master's,On Leave
+EMP0294,Employee_294,52.0,Other,IT,Executive,41010.0,2025-01-03,1.1,5.0,74.0,Bachelor's,On Leave
+EMP0295,Employee_295,21.0,Female,Sales,Specialist,44406.0,2020-06-23,3.5,3.0,63.0,Bachelor's,Active
+EMP0296,Employee_296,30.0,Male,Marketing,Specialist,65826.0,2019-06-23,18.8,4.0,97.0,Bachelor's,Resigned
+EMP0297,Employee_297,41.0,Male,Finance,Manager,113990.0,2024-11-16,13.0,2.0,95.0,Diploma,Active
+EMP0298,Employee_298,58.0,Male,Operations,Developer,58215.0,2022-03-06,14.6,5.0,85.0,Bachelor's,Active
+EMP0299,Employee_299,41.0,Other,Marketing,Manager,101839.0,2019-08-05,6.6,3.0,75.0,Diploma,Resigned
+EMP0300,Employee_300,26.0,Other,IT,Executive,76540.0,2018-05-07,5.0,1.0,82.0,Diploma,Active
+EMP0301,Employee_301,21.0,Male,Operations,Developer,75438.0,2024-03-14,9.9,4.0,82.0,PhD,Active
+EMP0302,Employee_302,57.0,Other,Sales,Manager,39319.0,2025-02-26,16.9,3.0,61.0,Diploma,Resigned
+EMP0303,Employee_303,25.0,Female,HR,Manager,67212.0,2020-12-03,10.9,1.0,81.0,PhD,On Leave
+EMP0304,Employee_304,48.0,Other,HR,Manager,97602.0,2024-03-02,2.0,2.0,72.0,PhD,On Leave
+EMP0305,Employee_305,55.0,Female,Marketing,Executive,56980.0,2021-02-02,7.9,5.0,91.0,Master's,Active
+EMP0306,Employee_306,21.0,Female,Finance,Analyst,56607.0,2025-04-04,0.5,2.0,100.0,Diploma,Active
+EMP0307,Employee_307,28.0,Female,Sales,Developer,71963.0,2025-11-09,1.8,5.0,84.0,Master's,Resigned
+EMP0308,Employee_308,44.0,Male,Sales,Developer,23848.0,2022-08-15,5.3,3.0,96.0,Bachelor's,Active
+EMP0309,Employee_309,27.0,Male,Operations,Executive,88968.0,2024-10-08,11.1,4.0,93.0,PhD,On Leave
+EMP0310,Employee_310,51.0,Other,Operations,Manager,80424.0,2022-02-13,18.1,1.0,92.0,Master's,Active
+EMP0311,Employee_311,32.0,Male,Sales,Manager,43260.0,2020-01-14,1.6,4.0,72.0,Master's,On Leave
+EMP0312,Employee_312,41.0,Other,Finance,Analyst,29406.0,2024-09-13,11.0,3.0,93.0,PhD,Active
+EMP0313,Employee_313,60.0,Other,Operations,Specialist,72997.0,2019-07-05,3.0,5.0,97.0,Bachelor's,Active
+EMP0314,Employee_314,27.0,Female,Marketing,Specialist,63071.0,2024-05-13,13.1,5.0,98.0,PhD,Active
+EMP0315,Employee_315,38.0,Female,IT,Manager,99034.0,2024-01-13,17.8,3.0,75.0,Bachelor's,On Leave
+EMP0316,Employee_316,38.0,Female,Sales,Analyst,62284.0,2022-05-09,16.9,1.0,74.0,Master's,Resigned
+EMP0317,Employee_317,49.0,Female,Operations,Executive,113525.0,2024-10-21,1.8,4.0,73.0,PhD,On Leave
+EMP0318,Employee_318,54.0,Female,Sales,Analyst,85537.0,2020-02-10,14.2,4.0,68.0,Bachelor's,Active
+EMP0319,Employee_319,33.0,Male,IT,Manager,22334.0,2025-01-12,14.1,3.0,83.0,PhD,On Leave
+EMP0320,Employee_320,28.0,Other,Sales,Analyst,49711.0,2023-08-20,8.9,4.0,97.0,Diploma,Resigned
+EMP0321,Employee_321,37.0,Other,IT,Analyst,55364.0,2018-07-02,3.3,5.0,73.0,Master's,On Leave
+EMP0322,Employee_322,34.0,Female,IT,Developer,85276.0,2018-11-01,9.5,2.0,71.0,Bachelor's,Active
+EMP0323,Employee_323,59.0,Female,Finance,Executive,73549.0,2024-06-15,5.0,4.0,79.0,PhD,On Leave
+EMP0324,Employee_324,21.0,Other,HR,Executive,91591.0,2022-05-22,2.2,1.0,81.0,Diploma,On Leave
+EMP0325,Employee_325,38.0,Female,Finance,Executive,42688.0,2020-09-25,4.8,3.0,98.0,PhD,On Leave
+EMP0326,Employee_326,29.0,Other,Finance,Analyst,103904.0,2025-05-09,18.1,4.0,84.0,Bachelor's,On Leave
+EMP0327,Employee_327,57.0,Male,Operations,Executive,113230.0,2021-11-18,12.8,4.0,82.0,Diploma,Active
+EMP0328,Employee_328,56.0,Male,Operations,Executive,30793.0,2025-03-24,5.2,5.0,71.0,Diploma,On Leave
+EMP0329,Employee_329,35.0,Female,HR,Manager,115545.0,2022-07-26,17.7,3.0,76.0,Diploma,Resigned
+EMP0330,Employee_330,51.0,Male,HR,Specialist,94062.0,2019-08-07,10.0,4.0,93.0,Diploma,Resigned
+EMP0331,Employee_331,30.0,Male,HR,Manager,62914.0,2024-10-15,2.9,2.0,65.0,PhD,Resigned
+EMP0332,Employee_332,32.0,Female,Operations,Analyst,18617.0,2025-05-07,15.2,2.0,96.0,Master's,Resigned
+EMP0333,Employee_333,29.0,Other,HR,Developer,101032.0,2024-07-14,19.3,4.0,60.0,Bachelor's,On Leave
+EMP0334,Employee_334,44.0,Male,IT,Executive,117201.0,2026-04-01,13.5,2.0,74.0,Diploma,Resigned
+EMP0335,Employee_335,27.0,Female,IT,Specialist,95158.0,2022-03-03,16.5,3.0,78.0,PhD,On Leave
+EMP0336,Employee_336,59.0,Other,Marketing,Executive,74841.0,2020-06-16,7.2,2.0,70.0,PhD,Active
+EMP0337,Employee_337,35.0,Other,IT,Manager,45681.0,2018-10-17,3.4,3.0,62.0,PhD,On Leave
+EMP0338,Employee_338,55.0,Other,Finance,Analyst,95846.0,2018-11-04,13.1,1.0,63.0,Bachelor's,Resigned
+EMP0339,Employee_339,45.0,Male,Sales,Specialist,51126.0,2025-12-05,4.1,1.0,79.0,PhD,On Leave
+EMP0340,Employee_340,54.0,Female,HR,Specialist,97381.0,2020-07-27,18.0,5.0,99.0,Bachelor's,Resigned
+EMP0341,Employee_341,27.0,Female,HR,Manager,97823.0,2021-05-27,10.5,2.0,82.0,PhD,Resigned
+EMP0342,Employee_342,23.0,Other,IT,Developer,45222.0,2025-06-08,0.1,1.0,67.0,PhD,Active
+EMP0343,Employee_343,53.0,Male,HR,Analyst,51540.0,2021-08-10,5.3,1.0,66.0,Master's,Active
+EMP0344,Employee_344,44.0,Other,Finance,Executive,73836.0,2019-02-28,15.2,1.0,60.0,Master's,On Leave
+EMP0345,Employee_345,31.0,Female,Operations,Executive,75372.0,2022-12-03,7.5,3.0,71.0,Bachelor's,Resigned
+EMP0346,Employee_346,50.0,Female,Sales,Developer,71963.0,2025-07-21,17.7,2.0,67.0,Master's,On Leave
+EMP0347,Employee_347,24.0,Male,Operations,Analyst,72529.0,2025-10-22,8.8,5.0,84.0,Diploma,On Leave
+EMP0348,Employee_348,29.0,Female,HR,Developer,32802.0,2024-08-02,1.3,3.0,60.0,Master's,On Leave
+EMP0349,Employee_349,54.0,Other,Finance,Specialist,30483.0,2024-11-24,5.0,3.0,84.0,Master's,On Leave
+EMP0350,Employee_350,24.0,Male,Marketing,Manager,84265.0,2025-08-28,3.3,4.0,80.0,Master's,Resigned
+EMP0351,Employee_351,24.0,Other,Finance,Manager,90154.0,2024-07-27,4.7,4.0,88.0,PhD,Active
+EMP0352,Employee_352,49.0,Female,Sales,Analyst,83191.0,2018-02-13,8.2,5.0,95.0,Bachelor's,Active
+EMP0353,Employee_353,60.0,Other,Marketing,Executive,84628.0,2026-04-21,13.4,3.0,83.0,Bachelor's,Active
+EMP0354,Employee_354,42.0,Other,Sales,Specialist,96636.0,2025-12-22,7.3,4.0,67.0,Bachelor's,On Leave
+EMP0355,Employee_355,21.0,Female,IT,Executive,101055.0,2022-09-17,7.5,1.0,62.0,Master's,Resigned
+EMP0356,Employee_356,47.0,Male,IT,Executive,98065.0,2021-04-04,18.6,4.0,73.0,PhD,Active
+EMP0357,Employee_357,42.0,Male,Operations,Developer,24094.0,2019-08-15,13.2,5.0,68.0,PhD,Active
+EMP0358,Employee_358,24.0,Other,Marketing,Developer,94692.0,2025-09-25,18.4,2.0,97.0,Master's,On Leave
+EMP0359,Employee_359,27.0,Female,IT,Specialist,97450.0,2023-09-13,8.4,5.0,75.0,Diploma,Resigned
+EMP0360,Employee_360,39.0,Female,Finance,Manager,36111.0,2024-10-23,17.7,5.0,79.0,Diploma,On Leave
+EMP0361,Employee_361,56.0,Other,Operations,Manager,44330.0,2021-10-23,5.8,3.0,68.0,Master's,On Leave
+EMP0362,Employee_362,42.0,Other,Marketing,Analyst,117716.0,2023-09-16,11.7,4.0,94.0,Diploma,Resigned
+EMP0363,Employee_363,54.0,Male,HR,Analyst,67921.0,2020-01-22,1.1,3.0,70.0,Diploma,On Leave
+EMP0364,Employee_364,30.0,Male,Finance,Executive,44738.0,2026-01-12,16.3,1.0,99.0,Master's,On Leave
+EMP0365,Employee_365,56.0,Female,Operations,Manager,84967.0,2022-12-22,0.9,4.0,84.0,PhD,On Leave
+EMP0366,Employee_366,56.0,Male,Finance,Analyst,115474.0,2022-04-20,17.4,4.0,74.0,Diploma,On Leave
+EMP0367,Employee_367,59.0,Male,Marketing,Manager,56558.0,2025-03-22,1.5,2.0,92.0,Bachelor's,Resigned
+EMP0368,Employee_368,48.0,Female,HR,Specialist,52634.0,2020-03-19,16.9,1.0,81.0,PhD,On Leave
+EMP0369,Employee_369,23.0,Male,IT,Executive,96234.0,2018-11-20,16.9,3.0,91.0,Diploma,Active
+EMP0370,Employee_370,41.0,Other,Operations,Manager,42100.0,2026-02-26,10.1,4.0,94.0,PhD,Active
+EMP0371,Employee_371,35.0,Male,Finance,Executive,61393.0,2023-05-07,19.0,5.0,93.0,PhD,On Leave
+EMP0372,Employee_372,21.0,Male,Operations,Executive,76414.0,2021-11-20,18.4,2.0,62.0,Diploma,Resigned
+EMP0373,Employee_373,45.0,Female,HR,Specialist,112892.0,2022-01-17,16.4,3.0,92.0,PhD,Resigned
+EMP0374,Employee_374,39.0,Other,HR,Manager,59984.0,2026-02-04,3.3,5.0,94.0,Bachelor's,On Leave
+EMP0375,Employee_375,42.0,Other,HR,Manager,107837.0,2024-02-07,10.8,4.0,64.0,Master's,Active
+EMP0376,Employee_376,42.0,Male,Sales,Analyst,27600.0,2018-03-26,5.0,1.0,96.0,Master's,Resigned
+EMP0377,Employee_377,45.0,Female,Sales,Developer,74757.0,2023-01-13,13.5,5.0,60.0,Bachelor's,On Leave
+EMP0378,Employee_378,42.0,Other,Marketing,Analyst,64884.0,2026-02-10,15.7,3.0,98.0,Bachelor's,Resigned
+EMP0379,Employee_379,45.0,Female,Sales,Analyst,80126.0,2020-09-08,2.7,4.0,94.0,Diploma,On Leave
+EMP0380,Employee_380,40.0,Other,IT,Executive,19461.0,2026-09-05,2.5,1.0,96.0,PhD,On Leave
+EMP0381,Employee_381,26.0,Female,Marketing,Manager,116080.0,2023-04-14,18.1,5.0,69.0,Master's,Active
+EMP0382,Employee_382,60.0,Female,IT,Manager,33023.0,2020-11-26,11.3,1.0,95.0,PhD,On Leave
+EMP0383,Employee_383,25.0,Female,Marketing,Analyst,50858.0,2019-04-24,11.6,3.0,82.0,Master's,On Leave
+EMP0384,Employee_384,36.0,Male,Operations,Executive,99201.0,2019-04-11,9.7,3.0,99.0,Diploma,On Leave
+EMP0385,Employee_385,30.0,Other,Marketing,Specialist,65774.0,2023-07-06,0.1,2.0,74.0,PhD,Resigned
+EMP0386,Employee_386,29.0,Other,Finance,Executive,80908.0,2025-08-12,15.5,4.0,95.0,Bachelor's,Active
+EMP0387,Employee_387,59.0,Male,Operations,Executive,36350.0,2026-04-09,14.7,1.0,64.0,Bachelor's,On Leave
+EMP0388,Employee_388,22.0,Other,Operations,Specialist,71101.0,2021-01-18,5.2,5.0,90.0,Master's,Resigned
+EMP0389,Employee_389,35.0,Other,Sales,Executive,35548.0,2025-09-17,1.8,3.0,92.0,Bachelor's,On Leave
+EMP0390,Employee_390,60.0,Other,IT,Manager,117248.0,2026-03-15,3.2,5.0,96.0,Master's,On Leave
+EMP0391,Employee_391,51.0,Female,Operations,Analyst,46681.0,2025-04-03,5.3,2.0,62.0,Master's,On Leave
+EMP0392,Employee_392,45.0,Female,Finance,Developer,24086.0,2018-11-11,2.1,5.0,100.0,Diploma,On Leave
+EMP0393,Employee_393,58.0,Other,Finance,Specialist,40786.0,2024-11-13,7.3,1.0,93.0,Diploma,Resigned
+EMP0394,Employee_394,54.0,Female,IT,Executive,63224.0,2025-08-20,0.1,2.0,88.0,Master's,Active
+EMP0395,Employee_395,42.0,Other,HR,Executive,71963.0,2020-03-06,7.2,1.0,74.0,PhD,Resigned
+EMP0396,Employee_396,28.0,Female,Operations,Developer,80786.0,2021-10-06,12.9,4.0,61.0,Master's,Active
+EMP0397,Employee_397,57.0,Other,IT,Manager,35658.0,2026-01-19,2.9,2.0,76.0,Master's,On Leave
+EMP0398,Employee_398,59.0,Other,Sales,Analyst,112312.0,2022-02-07,9.0,4.0,90.0,Master's,Active
+EMP0399,Employee_399,59.0,Male,Sales,Specialist,118596.0,2020-10-22,10.2,2.0,81.0,PhD,On Leave
+EMP0400,Employee_400,25.0,Male,Marketing,Developer,68523.0,2020-02-01,4.0,5.0,86.0,Master's,On Leave
+EMP0401,Employee_401,32.0,Female,HR,Specialist,96618.0,2018-09-17,15.0,3.0,90.0,Master's,On Leave
+EMP0402,Employee_402,21.0,Other,Marketing,Developer,86425.0,2024-06-28,0.9,5.0,87.0,Master's,Resigned
+EMP0403,Employee_403,43.0,Other,Sales,Specialist,30807.0,2024-03-09,9.5,2.0,65.0,Diploma,On Leave
+EMP0404,Employee_404,47.0,Female,Marketing,Manager,18716.0,2018-10-17,2.4,1.0,84.0,Master's,On Leave
+EMP0405,Employee_405,47.0,Female,Finance,Analyst,38287.0,2024-11-19,5.1,5.0,87.0,Diploma,On Leave
+EMP0406,Employee_406,46.0,Male,Finance,Developer,90365.0,2026-08-06,7.4,5.0,90.0,Diploma,Resigned
+EMP0407,Employee_407,43.0,Other,Marketing,Developer,114440.0,2020-11-04,15.0,4.0,70.0,Bachelor's,Active
+EMP0408,Employee_408,46.0,Female,Marketing,Specialist,98481.0,2018-03-13,19.3,1.0,65.0,Master's,Resigned
+EMP0409,Employee_409,48.0,Male,Marketing,Analyst,52483.0,2021-06-03,12.2,4.0,85.0,Diploma,On Leave
+EMP0410,Employee_410,24.0,Male,Marketing,Developer,75536.0,2018-04-28,13.1,5.0,78.0,Master's,Active
+EMP0411,Employee_411,53.0,Other,Marketing,Manager,98634.0,2020-11-02,7.2,1.0,70.0,Bachelor's,Resigned
+EMP0412,Employee_412,43.0,Other,Sales,Developer,71143.0,2021-09-01,14.7,1.0,65.0,Diploma,On Leave
+EMP0413,Employee_413,58.0,Female,Marketing,Executive,54242.0,2021-10-07,9.1,4.0,96.0,Bachelor's,Resigned
+EMP0414,Employee_414,47.0,Other,IT,Analyst,91220.0,2019-09-10,6.8,1.0,92.0,Diploma,On Leave
+EMP0415,Employee_415,37.0,Other,Marketing,Developer,67424.0,2025-04-25,6.8,4.0,89.0,Bachelor's,Resigned
+EMP0416,Employee_416,37.0,Male,HR,Developer,101055.0,2021-11-23,4.6,3.0,86.0,Diploma,On Leave
+EMP0417,Employee_417,21.0,Other,Marketing,Executive,50539.0,2022-02-13,13.5,3.0,64.0,Master's,Resigned
+EMP0418,Employee_418,43.0,Male,Finance,Specialist,53268.0,2020-12-22,18.6,2.0,91.0,Master's,Active
+EMP0419,Employee_419,36.0,Female,Operations,Manager,48042.0,2021-04-27,12.4,2.0,66.0,Bachelor's,Active
+EMP0420,Employee_420,52.0,Other,Operations,Analyst,118171.0,2026-01-28,9.6,5.0,80.0,PhD,On Leave
+EMP0421,Employee_421,52.0,Male,Finance,Specialist,54735.0,2024-04-25,11.5,1.0,93.0,PhD,Resigned
+EMP0422,Employee_422,23.0,Other,Unknown,Executive,69605.0,2020-08-04,14.0,3.0,80.0,Bachelor's,Active
+EMP0423,Employee_423,34.0,Female,Operations,Specialist,31205.0,2023-06-20,17.2,2.0,95.0,Diploma,Active
+EMP0424,Employee_424,51.0,Other,Finance,Executive,65962.0,2020-08-14,4.2,3.0,83.0,PhD,Resigned
+EMP0425,Employee_425,32.0,Other,Sales,Manager,93483.0,2021-02-24,5.4,2.0,95.0,PhD,Resigned
+EMP0426,Employee_426,30.0,Other,IT,Manager,79995.0,2018-03-14,10.0,5.0,94.0,Diploma,Resigned
+EMP0427,Employee_427,37.0,Other,Finance,Specialist,24253.0,2024-02-23,3.3,2.0,76.0,PhD,On Leave
+EMP0428,Employee_428,49.0,Other,HR,Executive,52048.0,2023-06-18,11.1,3.0,82.0,Bachelor's,Resigned
+EMP0429,Employee_429,43.0,Other,HR,Specialist,44077.0,2026-03-25,5.7,3.0,92.0,PhD,On Leave
+EMP0430,Employee_430,26.0,Female,Sales,Specialist,55555.0,2025-11-05,17.4,3.0,86.0,PhD,Active
+EMP0431,Employee_431,31.0,Female,HR,Manager,71963.0,2023-11-10,14.2,5.0,85.0,Diploma,Resigned
+EMP0432,Employee_432,58.0,Other,Finance,Developer,72262.0,2020-03-28,0.5,2.0,76.0,Bachelor's,Active
+EMP0433,Employee_433,46.0,Male,IT,Analyst,26361.0,2025-09-02,0.5,4.0,93.0,Bachelor's,Active
+EMP0434,Employee_434,60.0,Male,Finance,Analyst,103830.0,2024-05-08,4.9,3.0,88.0,Master's,Active
+EMP0435,Employee_435,31.0,Male,Marketing,Analyst,104972.0,2023-06-28,9.5,5.0,77.0,PhD,Active
+EMP0436,Employee_436,55.0,Male,Unknown,Specialist,96326.0,2025-11-24,12.7,5.0,87.0,Diploma,Resigned
+EMP0437,Employee_437,55.0,Male,Sales,Analyst,75915.0,2022-06-14,5.2,3.0,60.0,Bachelor's,On Leave
+EMP0438,Employee_438,43.0,Female,IT,Developer,88136.0,2018-12-16,18.9,4.0,79.0,Bachelor's,Resigned
+EMP0439,Employee_439,59.0,Male,Finance,Analyst,89855.0,2023-04-14,17.6,4.0,85.0,Master's,Active
+EMP0440,Employee_440,45.0,Female,Operations,Manager,52469.0,2019-07-21,4.8,5.0,77.0,Diploma,On Leave
+EMP0441,Employee_441,55.0,Female,Operations,Developer,42641.0,2019-03-05,5.8,4.0,99.0,PhD,Resigned
+EMP0442,Employee_442,60.0,Female,Operations,Manager,60027.0,2018-03-02,19.4,1.0,71.0,Bachelor's,Resigned
+EMP0443,Employee_443,29.0,Other,Finance,Developer,113303.0,2018-04-03,3.0,3.0,73.0,Diploma,Resigned
+EMP0444,Employee_444,52.0,Female,Finance,Developer,109348.0,2018-06-03,16.9,2.0,63.0,Diploma,Resigned
+EMP0445,Employee_445,55.0,Female,HR,Manager,43191.0,2022-07-27,0.3,2.0,84.0,PhD,Active
+EMP0446,Employee_446,23.0,Male,Operations,Developer,114380.0,2019-09-22,19.6,4.0,84.0,Diploma,Resigned
+EMP0447,Employee_447,23.0,Other,IT,Specialist,86278.0,2019-05-16,12.8,2.0,83.0,Bachelor's,On Leave
+EMP0448,Employee_448,28.0,Male,IT,Developer,60534.0,2018-03-26,5.5,1.0,85.0,Master's,Active
+EMP0449,Employee_449,58.0,Other,HR,Developer,108230.0,2020-06-25,1.8,2.0,91.0,Bachelor's,On Leave
+EMP0450,Employee_450,42.0,Other,Marketing,Analyst,71963.0,2023-11-05,14.0,1.0,68.0,PhD,Active
+EMP0451,Employee_451,42.0,Other,Finance,Executive,75503.0,2021-01-23,7.6,2.0,76.0,Bachelor's,Resigned
+EMP0452,Employee_452,49.0,Other,Operations,Executive,89137.0,2025-04-19,3.7,3.0,80.0,PhD,Resigned
+EMP0453,Employee_453,56.0,Male,Marketing,Analyst,87617.0,2020-08-10,16.4,5.0,83.0,PhD,Active
+EMP0454,Employee_454,53.0,Female,Operations,Manager,20453.0,2023-10-08,6.4,1.0,94.0,PhD,Active
+EMP0455,Employee_455,52.0,Other,Marketing,Manager,98352.0,2022-06-14,12.8,1.0,66.0,Bachelor's,Active
+EMP0456,Employee_456,32.0,Male,Unknown,Manager,32031.0,2025-04-04,0.6,4.0,91.0,Diploma,Active
+EMP0457,Employee_457,35.0,Other,Finance,Analyst,19715.0,2021-11-16,18.6,1.0,89.0,Bachelor's,Resigned
+EMP0458,Employee_458,47.0,Female,Marketing,Analyst,98862.0,2022-09-02,14.7,3.0,64.0,Master's,On Leave
+EMP0459,Employee_459,27.0,Other,HR,Manager,87685.0,2024-04-07,10.5,2.0,96.0,Master's,On Leave
+EMP0460,Employee_460,56.0,Female,Unknown,Analyst,118438.0,2023-11-15,14.1,4.0,66.0,Master's,Active
+EMP0461,Employee_461,46.0,Other,Marketing,Executive,104184.0,2020-09-20,8.9,3.0,80.0,Diploma,Resigned
+EMP0462,Employee_462,48.0,Other,Sales,Executive,97745.0,2021-10-18,4.3,5.0,76.0,Diploma,Resigned
+EMP0463,Employee_463,46.0,Male,Sales,Analyst,55287.0,2018-09-05,19.9,3.0,60.0,Diploma,Active
+EMP0464,Employee_464,41.0,Male,IT,Executive,90569.0,2026-09-19,18.5,2.0,66.0,Bachelor's,Resigned
+EMP0465,Employee_465,30.0,Male,Finance,Executive,66114.0,2021-04-09,16.2,1.0,96.0,PhD,On Leave
+EMP0466,Employee_466,25.0,Other,IT,Executive,81246.0,2020-08-27,18.0,5.0,66.0,Diploma,Active
+EMP0467,Employee_467,57.0,Female,Operations,Analyst,25329.0,2023-06-27,8.7,1.0,74.0,Bachelor's,On Leave
+EMP0468,Employee_468,45.0,Male,Operations,Executive,86731.0,2018-06-18,11.3,3.0,92.0,Master's,Active
+EMP0469,Employee_469,46.0,Female,HR,Specialist,93399.0,2026-02-08,8.6,4.0,69.0,Master's,Resigned
+EMP0470,Employee_470,51.0,Other,Unknown,Analyst,89847.0,2024-05-03,8.0,4.0,68.0,Master's,Resigned
+EMP0471,Employee_471,33.0,Female,Marketing,Developer,103491.0,2021-09-20,19.9,5.0,75.0,Master's,Active
+EMP0472,Employee_472,48.0,Female,Unknown,Specialist,29743.0,2019-11-14,8.5,3.0,72.0,Diploma,Resigned
+EMP0473,Employee_473,22.0,Female,Marketing,Manager,63838.0,2025-10-05,8.8,2.0,72.0,Diploma,Active
+EMP0474,Employee_474,26.0,Male,Operations,Analyst,49856.0,2020-05-01,6.9,1.0,79.0,PhD,Resigned
+EMP0475,Employee_475,42.0,Male,HR,Specialist,45770.0,2021-09-17,15.0,5.0,90.0,Master's,On Leave
+EMP0476,Employee_476,22.0,Female,Operations,Specialist,104969.0,2026-01-09,3.4,3.0,72.0,Diploma,Active
+EMP0477,Employee_477,21.0,Male,Sales,Developer,104556.0,2022-11-28,18.3,3.0,66.0,Bachelor's,Resigned
+EMP0478,Employee_478,45.0,Male,Operations,Developer,84655.0,2019-06-16,17.3,5.0,65.0,Master's,Active
+EMP0479,Employee_479,50.0,Other,Marketing,Analyst,23210.0,2021-09-10,6.7,4.0,70.0,Bachelor's,Resigned
+EMP0480,Employee_480,43.0,Female,Operations,Executive,48959.0,2026-05-26,1.2,3.0,84.0,Bachelor's,On Leave
+EMP0481,Employee_481,35.0,Male,Finance,Executive,69491.0,2020-02-24,7.6,5.0,100.0,Master's,Resigned
+EMP0482,Employee_482,57.0,Male,IT,Developer,58944.0,2023-08-18,2.6,2.0,97.0,Master's,Active
+EMP0483,Employee_483,54.0,Male,Finance,Developer,118931.0,2020-11-19,18.3,3.0,64.0,Bachelor's,Active
+EMP0484,Employee_484,30.0,Other,Finance,Analyst,118327.0,2023-07-14,6.1,3.0,69.0,Master's,Active
+EMP0485,Employee_485,32.0,Male,IT,Specialist,98864.0,2022-10-19,12.2,5.0,74.0,Master's,On Leave
+EMP0486,Employee_486,43.0,Male,HR,Developer,35575.0,2026-10-16,14.2,3.0,71.0,PhD,Resigned
+EMP0487,Employee_487,29.0,Male,Sales,Manager,47658.0,2018-07-25,19.4,3.0,86.0,Master's,On Leave
+EMP0488,Employee_488,33.0,Male,Operations,Analyst,41209.0,2025-10-16,13.8,4.0,75.0,PhD,Resigned
+EMP0489,Employee_489,59.0,Other,HR,Developer,112398.0,2023-07-20,18.8,5.0,98.0,Bachelor's,On Leave
+EMP0490,Employee_490,49.0,Female,HR,Analyst,50207.0,2026-09-13,19.7,1.0,95.0,PhD,On Leave
+EMP0491,Employee_491,24.0,Male,Operations,Executive,75613.0,2024-05-25,16.6,4.0,70.0,PhD,Resigned
+EMP0492,Employee_492,24.0,Other,Marketing,Specialist,36643.0,2025-11-15,1.8,5.0,67.0,Master's,On Leave
+EMP0493,Employee_493,55.0,Male,Operations,Developer,72206.0,2023-08-01,3.6,5.0,72.0,PhD,Active
+EMP0494,Employee_494,41.0,Other,Finance,Manager,112158.0,2019-02-04,14.1,3.0,65.0,PhD,On Leave
+EMP0495,Employee_495,60.0,Male,Marketing,Developer,90134.0,2024-01-25,3.4,3.0,96.0,Master's,Active
+EMP0496,Employee_496,32.0,Other,IT,Analyst,72995.0,2022-05-24,15.4,4.0,78.0,Master's,Active
+EMP0497,Employee_497,33.0,Male,IT,Specialist,118321.0,2022-01-15,10.0,4.0,94.0,Bachelor's,On Leave
+EMP0498,Employee_498,36.0,Male,Sales,Specialist,104438.0,2025-08-14,8.8,5.0,98.0,Bachelor's,Active
+EMP0499,Employee_499,38.0,Other,Marketing,Specialist,71963.0,2018-03-05,1.1,3.0,62.0,Master's,Active
+EMP0500,Employee_500,57.0,Other,Operations,Executive,61399.0,2019-01-04,8.3,2.0,70.0,Diploma,On Leave
